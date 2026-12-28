@@ -1,11 +1,11 @@
-"""Draws the last year of public contributions as green ink, squirted by a small octopus.
+"""Draws the last year of public contributions as ink, squirted by a small octopus.
 Needs only Python. It reads the same calendar any visitor sees on the profile."""
 import html, json, math, os, random, re, sys, urllib.request
 from datetime import date
 HERE = os.path.dirname(os.path.abspath(__file__)); USER = os.environ.get('PROFILE_USER', 'Sasivisvan')
 G = json.load(open(os.path.join(HERE, 'glyphs.json')))
-PAPER = dict(bg='#f2efe6', fg='#0d0d12', dim='#6b6962', cell='#dcd7c9', a='#1f3de0', ink=['#a5d8a8', '#58b56f', '#218c4c', '#0c5a31'])
-INK = dict(bg='#0b0b0d', fg='#f2efe6', dim='#a3a099', cell='#232320', a='#ffc21a', ink=['#1f7a43', '#2c9e58', '#48cf7d', '#93f7b5'])
+PAPER = dict(bg='#f2efe6', fg='#0d0d12', dim='#6b6962', cell='#e0dbcd', a='#0d0d12', ink=['#b0aca1', '#7d7a72', '#45443f', '#0d0d12'])
+INK = dict(bg='#0b0b0d', fg='#f2efe6', dim='#a3a099', cell='#1f1f1d', a='#f2efe6', ink=['#55534e', '#8b8880', '#c4c0b5', '#f2efe6'])
 
 def days():
     req = urllib.request.Request(f'https://github.com/users/{USER}/contributions', headers={'User-Agent': 'profile-readme', 'X-Requested-With': 'XMLHttpRequest'})
@@ -63,13 +63,12 @@ def draw(D, c):
            '@media (prefers-reduced-motion:reduce){*{animation:none!important}.s{display:none}}')
     puff = ''.join(f'<circle class="q" style="--y:{r.uniform(-34, 34):.0f}px;animation-delay:{-k * .19:.2f}s" r="{r.uniform(6, 13):.1f}" fill="{c["ink"][1 + k % 3]}"/>' for k in range(8))
     total = sum(n for _, _, n in D); active = sum(1 for _, lv, _ in D if lv)
-    body = ''.join(f'<path stroke="{c["dim"]}" stroke-width="1.5" d="M{x-8} {y}h16M{x} {y-8}v16"/>' for x in (24, W - 24) for y in (24, H - 24))
-    body += text('mono', 'A YEAR IN INK', 52, 66, 17, c['dim'], track=2.2) + text('mono', 'PUBLIC CONTRIBUTIONS', W - 52, 66, 17, c['dim'], True, 2.2)
+    body = text('mono', 'A YEAR IN INK', 52, 66, 17, c['dim'], track=2.2) + text('mono', 'PUBLIC CONTRIBUTIONS', W - 52, 66, 17, c['dim'], True, 2.2)
     body += f'<path stroke="{c["cell"]}" stroke-width="{P * .62:.1f}" stroke-linecap="round" d="{cells}"/>{ink}'
     body += text('disp', f'{total:,}', 50, 352, 40, c['fg']); w = sum(G['disp'][ch][0] * .4 for ch in f'{total:,}')
     body += text('serif', f'contributions on {active} days', 62 + w, 351, 30, c['a']) + f'<g class="s" transform="translate(-300 0)">{puff}{octopus(c)}</g>'
-    t = f'{total:,} public contributions on {active} days in the last year, drawn as green ink by a small octopus.'
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{t}"><title>{t}</title><style>{css}</style><rect width="{W}" height="{H}" fill="{c["bg"]}"/>{body}</svg>'
+    t = f'{total:,} public contributions on {active} days in the last year, drawn as ink by a small octopus.'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{t}"><title>{t}</title><style>{css}</style><clipPath id="g"><rect x="2" y="2" width="{W-4}" height="{H-4}" rx="30"/></clipPath><g clip-path="url(#g)"><rect width="{W}" height="{H}" fill="{c["bg"]}"/>{body}</g><rect x="2" y="2" width="{W-4}" height="{H-4}" rx="30" fill="none" stroke="{c["fg"]}" stroke-width="3.5"/></svg>'
 
 if __name__ == '__main__':
     D = days()
