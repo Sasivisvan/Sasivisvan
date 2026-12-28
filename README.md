@@ -2,7 +2,7 @@
 
 I study computer science and AI at Amrita Vishwa Vidyapeetham, Chennai. I build agents, servers and phone apps, then test them until I know where they fail. I like working in a team, I'm happy to help anyone who is stuck, and I take on work I haven't done before so I keep learning.
 
-**[Portfolio](https://sasi-visvan-specimen.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/sasi-visvan)** · **[Email](mailto:sasivisvan@gmail.com)**
+**[Portfolio](https://sasi-visvan-specimen.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/sasi-visvan)** · **[npm](https://www.npmjs.com/~sasivisvan)** · **[Hugging Face](https://huggingface.co/sasivisvan24084)** · **[Email](mailto:sasivisvan@gmail.com)**
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ink-dark.svg"><img src="assets/ink-light.svg" width="100%" alt="A year of contributions. A small octopus swims across the calendar, and its green ink lands on the days with commits."></picture>
 
@@ -37,4 +37,11 @@ I study computer science and AI at Amrita Vishwa Vidyapeetham, Chennai. I build 
 
 [All 56 projects](https://sasi-visvan-specimen.vercel.app/#/work), with what failed and who did what. Many were built with AI coding tools, and their pages say so.
 
-**I work with** Python, TypeScript, C++ and SQL · FastAPI, Next.js, React and Flutter · PostgreSQL, MySQL, MongoDB and Redis · AWS, Vercel, Docker and GitHub Actions
+## About me
+
+- **Studying** B.Tech in Computer Science and Engineering (Artificial Intelligence) at Amrita Vishwa Vidyapeetham, Chennai, 2024 to 2028. CGPA 8.71.
+- **Certified** Top 1% in NPTEL's Data Structures and Algorithms using Python, with 92%. Python, Java and Machine Learning through Infosys Springboard.
+- **Working with** Python, TypeScript, C++ and SQL. FastAPI, Next.js, React and Flutter. PostgreSQL, MySQL, MongoDB and Redis. AWS, Vercel, Docker and GitHub Actions.
+- **Published** [glass-morphism](https://www.npmjs.com/package/@sasivisvan/glass-morphism) on npm and a [coral reef health demo](https://huggingface.co/spaces/sasivisvan24084/coral-reef-health-monitor) on Hugging Face, built with a team of four.
+
+The same work, told four ways: [Specimen](https://sasi-visvan-specimen.vercel.app), [Octo](https://sasi-visvan-octo.vercel.app), [Sumi Ink](https://sasi-visvan-sumi.vercel.app) and [Follow the Lamp](https://sasi-visvan-vilakku.vercel.app).
