@@ -2,7 +2,7 @@
 
 I study computer science and AI at Amrita Vishwa Vidyapeetham, Chennai. I build agents, servers and phone apps, then test them until I know where they fail. I like working in a team, I'm happy to help anyone who is stuck, and I take on work I haven't done before so I keep learning.
 
-**[Portfolio](https://sasi-visvan-specimen.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/sasi-visvan)** · **[npm](https://www.npmjs.com/~sasivisvan)** · **[Hugging Face](https://huggingface.co/sasivisvan24084)** · **[Email](mailto:sasivisvan@gmail.com)**
+**[Portfolio](https://sasi-visvan-specimen.vercel.app)** · **[LinkedIn](https://www.linkedin.com/in/sasi-visvan)** · **[npm](https://www.npmjs.com/~sasivisvan)** · **[Hugging Face](https://huggingface.co/sasivisvan24084)** · **[Codeforces](https://codeforces.com/profile/sasivisvan)** · **[Email](mailto:sasivisvan@gmail.com)**
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ink-dark.svg"><img src="assets/ink-light.svg" width="100%" alt="A year of contributions. A small octopus swims across the calendar, and its green ink lands on the days with commits."></picture>
 
