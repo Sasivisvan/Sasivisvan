@@ -4,8 +4,8 @@ import html, json, math, os, random, re, sys, urllib.request
 from datetime import date
 HERE = os.path.dirname(os.path.abspath(__file__)); USER = os.environ.get('PROFILE_USER', 'Sasivisvan')
 G = json.load(open(os.path.join(HERE, 'glyphs.json')))
-PAPER = dict(bg='#f2efe6', fg='#0d0d12', dim='#6b6962', cell='#e0dbcd', a='#0d0d12', ink=['#b0aca1', '#7d7a72', '#45443f', '#0d0d12'])
-INK = dict(bg='#0b0b0d', fg='#f2efe6', dim='#a3a099', cell='#1f1f1d', a='#f2efe6', ink=['#55534e', '#8b8880', '#c4c0b5', '#f2efe6'])
+PAPER = dict(bg='#f2efe6', fg='#0d0d12', dim='#6b6962', cell='#e0dbcd', a='#0d0d12', ink=['#0d0d12'] * 4)
+INK = dict(bg='#0b0b0d', fg='#f2efe6', dim='#a3a099', cell='#1f1f1d', a='#f2efe6', ink=['#f2efe6'] * 4)
 
 def days():
     req = urllib.request.Request(f'https://github.com/users/{USER}/contributions', headers={'User-Agent': 'profile-readme', 'X-Requested-With': 'XMLHttpRequest'})
@@ -54,7 +54,7 @@ def draw(D, c):
         if not lv: continue
         u = (x + 55 + 90) / (W + 200); far = abs(path(u)[1] - y) / P; t = u * swim * T + .05 + far * .07 + r.random() * .1
         extra = ''.join(f'M{math.cos(a) * P * .62:.1f} {math.sin(a) * P * .62:.1f}h0' for a in (r.random() * math.tau for _ in range(lv - 2))) if lv > 2 else ''
-        ink += f'<g transform="translate({x:.1f} {y:.1f})"><g class="i" style="animation-delay:{t:.2f}s"><path fill="{c["ink"][lv-1]}" d="{blot(r, P * (.37 + lv * .028))}"/>' + (f'<path stroke="{c["ink"][lv-1]}" stroke-width="3.6" stroke-linecap="round" d="{extra}"/>' if extra else '') + '</g></g>'
+        ink += f'<g transform="translate({x:.1f} {y:.1f})"><g class="i" style="animation-delay:{t:.2f}s"><path fill="{c["ink"][lv-1]}" d="{blot(r, P * (.2 + lv * .085))}"/>' + (f'<path stroke="{c["ink"][lv-1]}" stroke-width="3.6" stroke-linecap="round" d="{extra}"/>' if extra else '') + '</g></g>'
     keys = lambda dx=0: ''.join(f'{k / 24 * swim * 100:.2f}%{{transform:translate({path(k / 24)[0]:.0f}px,{path(k / 24)[1]:.0f}px) rotate({math.degrees(math.atan2(math.cos(k / 24 * math.tau * 2.5) * 2.5 * P * math.tau * 2.5, W + 200)) * .7:.0f}deg)}}' for k in range(25)) + f'100%{{transform:translate({W + 110}px,{path(1)[1]:.0f}px)}}'
     css = (f'@keyframes s{{{keys()}}}.s{{animation:s {T}s linear infinite}}'
            f'@keyframes i{{0%{{transform:scale(0);opacity:0}}.6%{{transform:scale(1.55);opacity:.75}}1.6%{{transform:scale(.9);opacity:1}}2.6%,84%{{transform:scale(1);opacity:1}}93%,100%{{transform:scale(1.5);opacity:0}}}}.i{{animation:i {T}s ease-out infinite backwards}}'
@@ -67,7 +67,7 @@ def draw(D, c):
     body += f'<path stroke="{c["cell"]}" stroke-width="{P * .62:.1f}" stroke-linecap="round" d="{cells}"/>{ink}'
     body += text('disp', f'{total:,}', 50, 352, 40, c['fg']); w = sum(G['disp'][ch][0] * .4 for ch in f'{total:,}')
     body += text('serif', f'contributions on {active} days', 62 + w, 351, 30, c['a']) + f'<g class="s" transform="translate(-300 0)">{puff}{octopus(c)}</g>'
-    t = f'{total:,} public contributions on {active} days in the last year, drawn as ink by a small octopus.'
+    t = f'{total:,} public contributions on {active} days in the last year, drawn as black ink by a small octopus.'
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="{t}"><title>{t}</title><style>{css}</style><clipPath id="g"><rect x="2" y="2" width="{W-4}" height="{H-4}" rx="30"/></clipPath><g clip-path="url(#g)"><rect width="{W}" height="{H}" fill="{c["bg"]}"/>{body}</g><rect x="2" y="2" width="{W-4}" height="{H-4}" rx="30" fill="none" stroke="{c["fg"]}" stroke-width="3.5"/></svg>'
 
 if __name__ == '__main__':

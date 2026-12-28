@@ -13,7 +13,7 @@
 <a href="https://sasi-visvan.vercel.app/#/work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/go-projects-dark.svg"><img src="assets/go-projects-light.svg" width="24%" alt="ALL PROJECTS"></picture></a>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ink-dark.svg"><img src="assets/ink-light.svg" width="100%" alt="2,375 public contributions on 177 days in the last year, drawn as ink by a small octopus."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ink-dark.svg"><img src="assets/ink-light.svg" width="100%" alt="2,376 public contributions on 177 days in the last year, drawn as black ink by a small octopus."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills. Languages: PYTHON, JAVASCRIPT, TYPESCRIPT, C++, JAVA, KOTLIN. Frameworks: FASTAPI, REACT, NODE.JS, NEXT.JS, FLUTTER, PYTORCH. Data: MONGODB, SQLITE, MYSQL, POSTGRESQL, SUPABASE, REDIS. Shipping: ACTIONS, GIT, VERCEL, AWS, LINUX, DOCKER."></picture>
 

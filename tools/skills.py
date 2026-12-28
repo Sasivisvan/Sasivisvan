@@ -5,10 +5,10 @@ import json, math, os
 HERE = os.path.dirname(os.path.abspath(__file__))
 G = json.load(open(os.path.join(HERE, 'glyphs.json'))); LOGO = json.load(open(os.path.join(HERE, 'logos.json')))
 ROWS = [
-    ('LANGUAGES', [('python', 'PYTHON', 90), ('javascript', 'JAVASCRIPT', 75), ('typescript', 'TYPESCRIPT', 70), ('cplusplus', 'C++', 65), ('openjdk', 'JAVA', 55), ('kotlin', 'KOTLIN', 45)]),
-    ('FRAMEWORKS', [('fastapi', 'FASTAPI', 85), ('react', 'REACT', 72), ('nodedotjs', 'NODE.JS', 70), ('nextdotjs', 'NEXT.JS', 65), ('flutter', 'FLUTTER', 60), ('pytorch', 'PYTORCH', 50)]),
-    ('DATA', [('mongodb', 'MONGODB', 72), ('sqlite', 'SQLITE', 70), ('mysql', 'MYSQL', 65), ('postgresql', 'POSTGRESQL', 62), ('supabase', 'SUPABASE', 50), ('redis', 'REDIS', 45)]),
-    ('SHIPPING', [('githubactions', 'ACTIONS', 85), ('git', 'GIT', 82), ('vercel', 'VERCEL', 80), ('amazonwebservices', 'AWS', 65), ('linux', 'LINUX', 65), ('docker', 'DOCKER', 62)]),
+    ('LANGUAGES', [('python', 'PYTHON', 90), ('javascript', 'JAVASCRIPT', 55), ('typescript', 'TYPESCRIPT', 50), ('cplusplus', 'C++', 65), ('openjdk', 'JAVA', 55), ('kotlin', 'KOTLIN', 35)]),
+    ('FRAMEWORKS', [('fastapi', 'FASTAPI', 85), ('react', 'REACT', 52), ('nodedotjs', 'NODE.JS', 70), ('nextdotjs', 'NEXT.JS', 45), ('flutter', 'FLUTTER', 42), ('pytorch', 'PYTORCH', 50)]),
+    ('DATA', [('mongodb', 'MONGODB', 72), ('sqlite', 'SQLITE', 70), ('mysql', 'MYSQL', 65), ('postgresql', 'POSTGRESQL', 62), ('supabase', 'SUPABASE', 50), ('redis', 'REDIS', 33)]),
+    ('SHIPPING', [('githubactions', 'ACTIONS', 85), ('git', 'GIT', 82), ('vercel', 'VERCEL', 80), ('amazonwebservices', 'AWS', 65), ('linux', 'LINUX', 65), ('docker', 'DOCKER', 45)]),
 ]
 PAPER, INK = dict(bg='#f2efe6', fg='#0d0d12', dim='#6b6962'), dict(bg='#0b0b0d', fg='#f2efe6', dim='#a3a099')
 # '+' is not in glyphs.json, so it is drawn here, on the same 100-unit size.
