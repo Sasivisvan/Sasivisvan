@@ -23,7 +23,7 @@
 
 <a href="https://sasi-visvan.vercel.app/#/work/tantrotsav-web"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tantrotsav-dark.svg"><img src="assets/tantrotsav-light.svg" width="100%" alt="Tantrotsav. The platform that runs my college fest’s contests. 150+ people at once. The platform that manages our college fest’s online contests: logins, questions, timers, code judging and results. Built with a teammate. Next.js on Vercel, MongoDB Atlas, and Judge0 on AWS EC2 to run submitted code safely. Rebuilt in December 2026 for the next fest, with eight contests and teams of two."></picture></a>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/bar-built-dark.svg"><img src="assets/bar-built-light.svg" width="100%" alt="ALSO BUILT."></picture>
+<!-- <picture><source media="(prefers-color-scheme: dark)" srcset="assets/bar-built-dark.svg"><img src="assets/bar-built-light.svg" width="100%" alt="ALSO BUILT."></picture> -->
 
 <p align="center">
 <a href="https://sasi-visvan.vercel.app/#/work/codegraph-context"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/codegraph-dark.svg"><img src="assets/codegraph-light.svg" width="49%" alt="CODEGRAPH-CONTEXT. It remembers what calls what. 0.794 file recall on 449 commits."></picture></a>
