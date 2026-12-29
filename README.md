@@ -34,7 +34,7 @@
 <a href="https://github.com/Sasivisvan/Glass-Morphism"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/glass-dark.svg"><img src="assets/glass-light.svg" width="49%" alt="GLASS MORPHISM. A window that bends what is behind. 607 npm downloads, early weeks."></picture></a>
 </p>
 
-<a href="https://sasi-visvan.vercel.app/#/work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/all-dark.svg"><img src="assets/all-light.svg" width="100%" alt="All 56 projects. Every project, with what failed and who did what. Many were built with AI coding tools, and their pages say so."></picture></a>
+<!-- <a href="https://sasi-visvan.vercel.app/#/work"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/all-dark.svg"><img src="assets/all-light.svg" width="100%" alt="All 56 projects. Every project, with what failed and who did what."></picture></a> -->
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/bar-me-dark.svg"><img src="assets/bar-me-light.svg" width="100%" alt="ABOUT ME."></picture>
 
